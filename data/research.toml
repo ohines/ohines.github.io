@@ -115,7 +115,7 @@ url = "https://arxiv.org/abs/2309.13324"
 [[presentation]]
 title = "The role of surrogate outcomes in combining data from multiple studies"
 venue = "Statistical Learning and Data Science"
-location = "New York, NY, USA"
+location = "New York NY, USA"
 invited = true
 month = "November"
 year = 2026
@@ -131,7 +131,7 @@ year = 2026
 [[presentation]]
 title = "Where best to intervene?"
 venue = "New England Statistics Symposium"
-location = "Storrs, CT, USA"
+location = "Storrs CT, USA"
 invited = true
 month = "May"
 year = 2026
